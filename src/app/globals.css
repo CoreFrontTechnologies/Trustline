@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-paper: #fbf8f3;
+  --bg-card: #ffffff;
+  --color-ink: #181513;
+  --color-terracotta: #b85026;
+  --border-subtle: #e7e0d3;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--color-ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif {
+  font-family: 'Newsreader', 'Georgia', serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom Grid background style matching Mailwright reference */
+.bg-warm-grid {
+  background-color: #fbf8f3;
+  background-image: 
+    linear-gradient(to right, rgba(175, 155, 135, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(175, 155, 135, 0.12) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-dark-grid {
+  background-color: #161311;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Refined selection color */
+::selection {
+  background-color: #f7d6cb;
+  color: #5d2716;
+}
+
+/* Smooth transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
