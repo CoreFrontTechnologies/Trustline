@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { HelpCircle, ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import FaqAccordion, { defaultFaqs } from "@/components/FaqAccordion";
+import FaqAccordion from "@/components/FaqAccordion";
+import { defaultFaqs } from "@/data/faqsData";
 
 export const metadata = {
   title: "Frequently Asked Questions",
@@ -61,7 +62,7 @@ export default function FaqsPage() {
         </p>
         <Link
           href="/contact"
-          className="inline-flex items-center justify-center px-8 py-3.5 text-sm font-semibold text-white bg-terracotta-500 hover:bg-terracotta-600 rounded-full transition-all shadow-xs"
+          className="inline-flex items-center justify-center px-8 py-3.5 text-sm font-semibold text-white bg-terracotta-500 hover:bg-terracotta-600 rounded-full transition-all shadow-sm"
         >
           Discuss your communications needs
         </Link>

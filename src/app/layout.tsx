@@ -52,9 +52,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="h-full">
-      <body className="min-h-screen flex flex-col bg-warm-grid text-ink antialiased selection:bg-terracotta-200 selection:text-terracotta-900">
+      <body className="min-h-screen flex flex-col text-ink antialiased" style={{ backgroundColor: '#fbf8f3', backgroundImage: 'linear-gradient(to right, rgba(175,155,135,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(175,155,135,0.12) 1px, transparent 1px)', backgroundSize: '32px 32px' }}>
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 min-h-screen">{children}</main>
         <Footer />
       </body>
     </html>
